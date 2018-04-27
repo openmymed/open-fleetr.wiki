@@ -48,3 +48,15 @@ Vehicle Checkout : ```PUT /OpenFleetr/vehicle/checking/{vehicle_id}```
 Vehicle Checkin : ```POST /OpenFleetr/vehicle/checking```
 
 ---
+
+Vehicle Location History List : ```GET /OpenFleetr/vehicle/location/history```
+
+Vehicle Location History Read : ```GET /OpenFleetr/vehicle/location/history/{vehicle_id}```
+
+---
+
+Vehicle Status History List : ```GET /OpenFleetr/vehicle/status/history```
+
+Vehicle Status History Read : ```GET /OpenFleetr/vehicle/status/history/{vehicle_id}```
+
+---
