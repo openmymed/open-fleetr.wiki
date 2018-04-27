@@ -1,4 +1,4 @@
-HTTP Request Type | Endpoint | Results
+Request | Endpoint | Result
 --------|---------------------|--------
 {POST}  |/OpenFleetr/user/auth | user token and id
 {GET}   |/OpenFleetr/user/driver/{driver_id} | driver details
