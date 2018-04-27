@@ -5,4 +5,10 @@ HTTP Request Type | Endpoint | Results
 {GET}   |/OpenFleetr/user/driver | list of drivers
 {PUT}   |/OpenFleetr/user/driver/{driver_id} | updates a driver
 {POST}  |/OpenFleetr/user/driver | creates a new driver with a random username and password
-{DELETE}| /OpenFleetr/user/driver/{driver_id} | delets a driver
+{DELETE}|/OpenFleetr/user/driver/{driver_id} | deletes a driver
+{GET}   |/OpenFleetr/vehicle/{vehicle_id} |  vehicle details
+{GET}   |/OpenFleetr/vehicle | list of vehicles
+{PUT}   |/OpenFleetr/vehicle/{vehicle_id} | updates a vehicle
+{POST}  |/OpenFleetr/vehicle | creates a new vehicle
+{DELETE}|/OpenFleetr/vehicle/{vehicle_id} | deletes a vehicle
+
