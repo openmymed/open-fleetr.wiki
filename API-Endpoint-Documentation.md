@@ -1,18 +1,29 @@
 
-Login > POST /OpenFleetr/user/auth 
+Login : ```POST /OpenFleetr/user/auth```
 
-Driver details : > GET /OpenFleetr/user/driver/{driver_id}
+---
 
-Driver list : > GET /OpenFleetr/user/driver 
+Driver list : ```GET /OpenFleetr/user/driver```
 
-Driver update : > PUT /OpenFleetr/user/driver/{driver_id}
+Driver read : ```GET /OpenFleetr/user/driver/{driver_id}``` 
 
-Driver create : >  POST /OpenFleetr/user/driver 
+Driver update : ```PUT /OpenFleetr/user/driver/{driver_id}```
 
-{DELETE}|/OpenFleetr/user/driver/{driver_id} | deletes a driver
-{GET}   |/OpenFleetr/vehicle/{vehicle_id} |  vehicle details
-{GET}   |/OpenFleetr/vehicle | list of vehicles
-{PUT}   |/OpenFleetr/vehicle/{vehicle_id} | updates a vehicle
-{POST}  |/OpenFleetr/vehicle | creates a new vehicle
-{DELETE}|/OpenFleetr/vehicle/{vehicle_id} | deletes a vehicle
+Driver create : ```POST /OpenFleetr/user/driver``` 
+
+Driver delete: ```DELETE /OpenFleetr/user/driver/{driver_id}```
+
+---
+
+Vehicle list : ```GET /OpenFleetr/vehicle```
+
+Vehicle read : ```GET /OpenFleetr/vehicle/{vehicle_id}```
+
+Vehicle update : ```PUT /OpenFleetr/vehicle/{vehicle_id}```
+
+Vehicle create : ```POST /OpenFleetr/vehicle```
+
+Vehicle delete : ```DELETE /OpenFleetr/vehicle/{vehicle_id}```
+
+---
 
