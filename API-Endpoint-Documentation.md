@@ -49,6 +49,16 @@ Vehicle Checkin : ```POST /OpenFleetr/vehicle/checking```
 
 ---
 
+Dispatch Orders List : ```GET /OpenFleetr/vehicle/dispatch```
+
+Dispatch Order Read : ```GET /OpenFleetr/vehicle/dispatch/{order_id}```
+
+Dispatch Order Create : ```PUT /OpenFleetr/vehicle/dispatch/{vehicle_id}```
+
+Dispatch Order Cancel : ```DELETE /OpenFleetr/vehicle/dispatch{order_id}```
+
+---
+
 Vehicle Location History List : ```GET /OpenFleetr/vehicle/location/history```
 
 Vehicle Location History Read : ```GET /OpenFleetr/vehicle/location/history/{vehicle_id}```
@@ -58,5 +68,11 @@ Vehicle Location History Read : ```GET /OpenFleetr/vehicle/location/history/{veh
 Vehicle Status History List : ```GET /OpenFleetr/vehicle/status/history```
 
 Vehicle Status History Read : ```GET /OpenFleetr/vehicle/status/history/{vehicle_id}```
+
+---
+
+Dispatch Order History : ```GET /OpenFleetr/vehicle/dispatch/history```
+
+Vehicle Dispatch Order History : ```GET /OpenFleetr/vehicle/dispatch/history/{vehicle_id}```
 
 ---
