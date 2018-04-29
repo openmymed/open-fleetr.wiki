@@ -76,3 +76,7 @@ Dispatch Order History : ```GET /OpenFleetr/vehicle/dispatch/history```
 Vehicle Dispatch Order History : ```GET /OpenFleetr/vehicle/dispatch/history/{vehicle_id}```
 
 ---
+
+Notifications Service : ```ws://OpenFleetr/notifications/{user_token}```
+
+---
