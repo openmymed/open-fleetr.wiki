@@ -49,7 +49,21 @@
 
 ```DELETE``` /vehicle/manage/{vehicle_id} --> Delete a vehicle, its status entry, and its location entry.
 
----
+### Geographical Area Management
+```GET``` /geographicalarea/manager/ --> List all geographical areas(binary data).
 
+```GET``` /geographicalarea/manager/{area_id} --> Read the geographical area coordinates(string).
 
+```POST``` /geographicalarea/manager/ --> create a new geographical area.
+
+```DELETE``` /geographicalarea/manager/{area_id} --> Delete a geographical area.
+
+### Jurisdiction Management
+```GET``` /user/dispatcher/manager/jurisdiction/ --> List all jurisdiction relationships for all dispatchers.
+
+```GET``` /user/dispatcher/manager/jurisdiction/{dispatcher_id} --> List the jurisdictions of a dispatcher.
+
+```PUT``` /user/dispatcher/manager/jurisdiction/{dispatcher_id} --> add or remove jurisdictions to a dispatcher.
+
+```DELETE``` /user/dispatcher/manager/jurisdiction/{dispatcher_id} -->  delete all dispatcher jurisdictions.
 
