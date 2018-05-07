@@ -42,8 +42,17 @@
 
 ---
 
+```GET``` /vehicle/manage/ --> List all vehicles.
 
+```GET``` /vehicle/manage/{vehicle_id} --> Read a vehicle.
 
+```POST``` /vehicle/manage/ --> Create a new vehicle, location entry, and status entry.
+
+```PUT``` /vehicle/manage/ --> Update a vehicle.
+
+```DELETE``` /vehicle/manage/ --> Delete a vehicle, its status entry, and its location entry.
+
+---
 
 
 
