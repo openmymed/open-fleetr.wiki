@@ -12,9 +12,9 @@
 
 ```POST``` /user/driver/manager/ --> Create a new driver with a random username and password.
 
-```PUT``` /user/driver/manager/ --> Edit a driver.
+```PUT``` /user/driver/manager/{driver_id} --> Edit a driver.
 
-```DELETE``` /user/driver/manager/ --> Delete a driver.
+```DELETE``` /user/driver/manager/{driver_id} --> Delete a driver.
 
 ### API User Management
 ```GET``` /user/api/management/ --> List all API users with tokens.
@@ -23,9 +23,9 @@
 
 ```POST``` /user/api/management/ --> Create a new API user with a random token.
 
-```PUT``` /user/api/management/ --> Edit an API user.
+```PUT``` /user/api/management/{api_user_id} --> Edit an API user.
 
-```DELETE``` /user/api/management/ --> Delete an API user.
+```DELETE``` /user/api/management/{api_user_id} --> Delete an API user.
 
 ### Dispatcher Management
 ```GET``` /user/dispatcher/manager/ --> List all Dispatchers with passwords.
@@ -34,9 +34,9 @@
 
 ```POST``` /user/dispatcher/manager/ --> Create a new dispatcher.
 
-```PUT``` /user/dispatcher/manager/ --> Update a dispatcher.
+```PUT``` /user/dispatcher/manager/{dispatcher_id} --> Update a dispatcher.
 
-```DELETE``` /user/dispatcher/manager/ --> Delete a dispatcher.
+```DELETE``` /user/dispatcher/manager/{dispatcher_id} --> Delete a dispatcher.
 
 ### Vehicle Management 
 ```GET``` /vehicle/manage/ --> List all vehicles.
@@ -45,9 +45,9 @@
 
 ```POST``` /vehicle/manage/ --> Create a new vehicle, location entry, and status entry.
 
-```PUT``` /vehicle/manage/ --> Update a vehicle.
+```PUT``` /vehicle/manage/{vehicle_id} --> Update a vehicle.
 
-```DELETE``` /vehicle/manage/ --> Delete a vehicle, its status entry, and its location entry.
+```DELETE``` /vehicle/manage/{vehicle_id} --> Delete a vehicle, its status entry, and its location entry.
 
 ---
 
