@@ -18,3 +18,31 @@
 
 ---
 
+```GET``` /user/api/management/ --> List all API users with tokens.
+
+```GET``` /user/api/management/{api_user_id} --> Read a particular API user.
+
+```POST``` /user/api/management/ --> Create a new API user with a random token.
+
+```PUT``` /user/api/management/ --> Edit an API user.
+
+```DELETE``` /user/api/management/ --> Delete an API user.
+
+---
+
+```GET``` /user/dispatcher/manager/ --> List all Dispatchers with passwords.
+
+```GET``` /user/dispatcher/manager/{dispatcher_id} --> Read a particular dispatcher.
+
+```POST``` /user/dispatcher/manager/ --> Create a new dispatcher.
+
+```PUT``` /user/dispatcher/manager/ --> Update a dispatcher.
+
+```DELETE``` /user/dispatcher/manager/ --> Delete a dispatcher.
+
+---
+
+
+
+
+
